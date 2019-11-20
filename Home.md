@@ -4,6 +4,18 @@ Welcome to the Inversify for Google Cloud Datastore.
 
 Use the right sidebar to navigate in our awesome and under construction documentation. If you're not sure what to look at, why not take a look at the Getting Started?
 
+## Table of Contents
+
+  * User's Guide
+    * [[Getting Started|Home]]
+    * [[Binding Container|BindingContainer]]    
+    * [[Entity Decorators|EntityDecorators]]
+    * [[Datastore Operations and Repository|DatastoreOperationsAndRepository]]
+  * Contribute
+    * [[Examples|Examples]]
+    * [[Issues and Bugs|IssuesBugs]]
+    * [[Other References|OtherReferences]]
+
 ## Installing
 
 You can install `inversify-datastore` using npm:
