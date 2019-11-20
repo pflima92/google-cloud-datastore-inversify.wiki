@@ -1,13 +1,15 @@
-Welcome to the Google Cloud Datastore InverisfyJs. 
+Welcome to the Inversify for Google Cloud Datastore.
 
-Use the sidebar on the right. If you're not sure what to look at, why not take a look at the Getting Started?
+`inversify-datastore` is an abstraction for storing and retrieving data from the [Google Cloud Datastore](https://cloud.google.com/datastore/docs/concepts/overview) wrapping [@google-cloud/datastore](https://github.com/googleapis/nodejs-datastore) using [InversifyJs](https://github.com/inversify/InversifyJS)
+
+Use the right sidebar to navigate in our awesome and under construction documentation. If you're not sure what to look at, why not take a look at the Getting Started?
 
 ## Installing
 
 You can install `inversify-datastore` using npm:
 
 ```sh
-npm install inversify inversify-datastore reflect-metadata --save
+npm install inversify inversify-datastore reflect-metadata @google-cloud/datastore --save
 ```
 
 ## The Basics
