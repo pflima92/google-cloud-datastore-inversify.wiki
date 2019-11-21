@@ -78,7 +78,7 @@ class Trader {
 
 ```
 
-Also you can check the (class-transformer)[https://github.com/typestack/class-transformer] documentation for further informations.
+Also you can check the [class-transformer](https://github.com/typestack/class-transformer) documentation for further informations.
 
 ## Class Validator
 
