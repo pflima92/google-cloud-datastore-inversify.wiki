@@ -116,6 +116,21 @@ class Trader {
 
 The implementation of the above entity class is pretty anemic indeed. But it shows in a nutshell how to use `class-validators` constraints to constrain those properties.
 
-If some constraint is triggered your Datastore Operation will return a rejected promise with a `EntityValidationError`.
+If some constraint is triggered your Datastore Operation will return a rejected promise with an `EntityValidationError`.
 
 Check the `class-validator` [documentation](https://github.com/typestack/class-validator) for detail of their usage.
+
+## Entity Options
+
+An `entity` decorator accepts an optional object to configure the save operation.
+
+```ts
+import {entity, id} from "inversify-datastore";
+import {Length, IsEmail, IsDate} from "class-validator";
+
+@entity("traders", {excludeLargeProperties: true})
+class Trader {
+}
+```
+
+* excludeLargeProperties - Automatically exclude large properties from indexing. It helps in storing large values.
